@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090a0c">
+<meta name="description" content="REBELUTION — Independent Street Culture. Break the rules. Define yourself.">
+<title>REBELUTION — Independent Street Culture</title>
+<style>
+:root{--bg:#090a0c;--bone:#ecebe8;--silver:#aeb2b8;--muted:#999da3;--line:rgba(220,225,232,.2);--chrome:linear-gradient(110deg,#777d86,#f5f6f7 35%,#858b94 62%,#d9dce0)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--bone);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.shell{width:min(1160px,calc(100% - 42px));margin:auto}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.logo{font-weight:900;letter-spacing:.18em;font-size:15px}.logo span{color:var(--silver)}
+nav{display:flex;gap:30px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#c8c9cc}
+nav a:hover{color:white}.hero{position:relative;min-height:650px;display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 44%;filter:grayscale(.72) contrast(1.08) brightness(.72)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.76),rgba(0,0,0,.12) 80%),linear-gradient(0deg,rgba(0,0,0,.65),transparent 60%)}
+.hero-content{position:relative;z-index:1;padding:70px 0 62px;max-width:650px}
+.kicker{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--silver)}
+h1{font-size:clamp(48px,8vw,96px);line-height:.88;letter-spacing:-.07em;margin:22px 0;background:var(--chrome);color:transparent;background-clip:text;-webkit-background-clip:text}
+.hero p{max-width:440px;color:#d0d0d0;font-size:14px;line-height:1.7}
+.button{display:inline-block;border:1px solid #c8cbd0;padding:13px 21px;margin-top:18px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;transition:.2s}
+.button:hover{background:#e7e8e9;color:#090a0c}
+section{padding:92px 0;border-bottom:1px solid var(--line)}
+.section-kicker{font-size:10px;letter-spacing:.3em;color:var(--silver);text-transform:uppercase}
+h2{font-size:clamp(34px,5vw,62px);line-height:.96;letter-spacing:-.055em;margin:18px 0 24px}
+.manifesto{display:grid;grid-template-columns:1fr .7fr;gap:50px;align-items:center}
+.manifesto-copy p{font-size:16px;line-height:1.8;color:#c2c4c8;max-width:620px}
+.manifesto-stamp{min-height:290px;border:1px solid var(--line);display:grid;place-items:center;position:relative;background:radial-gradient(circle at center,#292d33 0,#101216 52%,#090a0c 75%)}
+.manifesto-stamp:before,.manifesto-stamp:after{content:"";position:absolute;width:75%;height:1px;background:var(--line);transform:rotate(45deg)}
+.manifesto-stamp:after{transform:rotate(-45deg)}
+.stamp-star{font-size:100px;color:transparent;background:var(--chrome);background-clip:text;-webkit-background-clip:text;z-index:1}
+.statement{font-size:13px;letter-spacing:.16em;font-weight:bold;line-height:1.8}
+.story{display:grid;grid-template-columns:.95fr 1.05fr;gap:58px;align-items:center}
+.story-photo{position:relative;min-height:430px;border:1px solid var(--line);overflow:hidden}
+.story-photo img{width:100%;height:100%;min-height:430px;object-fit:cover;object-position:center 55%;filter:grayscale(1) contrast(1.08)}
+.story-copy p{color:#b9bbc0;line-height:1.85;font-size:14px}
+.coming{padding:100px 0;text-align:center;background:radial-gradient(ellipse at 50% 100%,#252a31 0,transparent 58%)}
+.coming h2{font-size:clamp(48px,9vw,100px);font-style:italic;letter-spacing:.04em;background:var(--chrome);color:transparent;background-clip:text;-webkit-background-clip:text;margin:20px 0}
+.coming p{font-size:11px;letter-spacing:.28em;color:#c2c4c8;text-transform:uppercase}
+.coming .line{height:1px;width:min(600px,80%);background:var(--line);margin:30px auto}
+footer{padding:26px 0;color:#8f9298;font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){header{height:auto;min-height:70px;align-items:flex-start;padding:22px 0;gap:18px;flex-direction:column}nav{gap:18px;flex-wrap:wrap;font-size:9px}.hero{min-height:570px}.hero-content{padding:48px 0}.manifesto,.story{grid-template-columns:1fr;gap:28px}.manifesto-stamp{min-height:210px}.story-photo,.story-photo img{min-height:340px}section{padding:68px 0}}
+@media(max-width:420px){.shell{width:calc(100% - 30px)}nav{gap:13px}.hero{min-height:520px}}
+</style>
+</head>
+<body>
+<header class="shell">
+  <a class="logo" href="#top">REBELUTION<span>®</span></a>
+  <nav aria-label="Navigasi utama">
+    <a href="#manifesto">Manifesto</a><a href="#story">Our Story</a><a href="#coming">Coming Soon</a>
+  </nav>
+</header>
+<main id="top">
+  <div class="hero">
+    <img src="assets/rebelution-founder.jpg" alt="Founder REBELUTION mengenakan kaus hitam dengan identitas REBELUTION">
+    <div class="shell hero-content">
+      <div class="kicker">Independent Street Culture</div>
+      <h1>NOT HERE<br>TO FIT IN.</h1>
+      <p>We are not made to follow. We are here to create our own identity, our own culture, and our own revolution.</p>
+      <a class="button" href="#coming">Discover the movement&nbsp; ↗</a>
+    </div>
+  </div>
+
+  <section id="manifesto">
+    <div class="shell manifesto">
+      <div class="manifesto-copy">
+        <div class="section-kicker">01 / Brand Manifesto</div>
+        <h2>WE ARE REBELUTION.<br>NOT HERE TO FIT IN.</h2>
+        <p>We don't follow the standard. We don't ask for permission. We create our own identity, our own culture, and our own revolution.</p>
+        <div class="statement">WE ARE DIFFERENT BY CHOICE.<br>BREAK THE RULES.<br>DEFINE YOURSELF.</div>
+      </div>
+      <div class="manifesto-stamp" aria-hidden="true"><div class="stamp-star">✳</div></div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="shell story">
+      <div class="story-photo"><img src="assets/rebelution-founder.jpg" alt="Potret editorial founder REBELUTION"></div>
+      <div class="story-copy">
+        <div class="section-kicker">02 / The Story Behind The Label</div>
+        <h2>BUILT TO<br>STAND APART.</h2>
+        <p>REBELUTION lahir dari keresahan terhadap dunia yang terlalu sering menetapkan bagaimana seseorang harus terlihat, berpakaian, dan diterima.</p>
+        <p>Kami percaya fashion bukan sekadar pakaian. Ia adalah medium untuk menyampaikan identitas, sikap, dan kebebasan berekspresi.</p>
+        <p>Terinspirasi dari energi Y2K, luxury streetwear, dan kultur underground, REBELUTION dibangun sebagai ruang bagi siapa pun yang berani memilih jalannya sendiri.</p>
+        <p>Bukan tentang menjadi berbeda demi perhatian. Ini tentang menjadi diri sendiri tanpa meminta persetujuan.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="coming" id="coming">
+    <div class="shell">
+      <div class="section-kicker">A new movement is on its way</div>
+      <h2>COMING SOON</h2>
+      <p>Stay tuned for the first REBELUTION collection</p>
+      <div class="line"></div>
+      <div class="statement">BREAK THE RULES. DEFINE YOURSELF.</div>
+    </div>
+  </section>
+</main>
+<footer class="shell"><div class="foot"><span>REBELUTION® — Independent Street Culture</span><span>Different by choice.</span></div></footer>
+</body>
+</html>
